@@ -1,0 +1,11 @@
+本工具內含的第三方函式庫：
+
+- libredwg-web 0.9.11（@mlightcad/libredwg-web，GNU LibreDWG 的 WebAssembly 版本）
+  授權：GPL-3.0-or-later　https://github.com/mlightcad/libredwg-web
+  用途：在瀏覽器內解析 DWG。
+- acad-ts（@node-projects/acad-ts，ACadSharp 的 TypeScript 移植）
+  授權：MIT（見 acad-ts.LICENSE.txt）　https://github.com/node-projects/acad-ts
+  用途：寫出標註 DWG／DXF。
+- PptxGenJS 4.0.1
+  授權：MIT（見 pptxgenjs.LICENSE.txt）　https://github.com/gitbrent/PptxGenJS
+  用途：產生簡報 PPTX。
